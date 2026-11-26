@@ -1,0 +1,11 @@
+{
+  "name": "BusBook",
+  "short_name": "BusBook",
+  "start_url": ".",
+  "display": "browser",
+  "background_color": "#FAFAF7",
+  "theme_color": "#AD3F16",
+  "description": "Search MSRTC buses and continue with the official app or website.",
+  "prefer_related_applications": false,
+  "icons": [{"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}

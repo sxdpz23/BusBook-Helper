@@ -1,0 +1,15 @@
+'https://app.msrtcors.com/msrtc/faq.html
++https://app.msrtcors.com/msrtc/privacy.html
+, baseUrl=
+, boardingPoint=
+1com.itms_consumer.navigation.Navigation.SearchBus
+2https://app.msrtcors.com/msrtc/configTransport.xml
+7com.itms_consumer.navigation.Navigation.SearchBusHelper
+8https://d21exhls3twf7i.cloudfront.net/msrtc/msrtcv2.json
+SearchBus(openTab=
+SearchBusHelper(type=
+baseUrl == null
+baseUrl must end in /: 
+baseUrl_
+databaseUrl
+loadDataWithBaseURL
